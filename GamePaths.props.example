@@ -1,0 +1,22 @@
+<!--
+  Copy this file to GamePaths.props (same directory) and fill in your paths.
+  GamePaths.props is gitignored — your local paths will never be committed.
+
+  Windows example:
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\ULTRAKILL</GameDir>
+    <ProfileDir>C:\Users\YourName\AppData\Roaming\r2modmanPlus-local\ULTRAKILL\profiles\Default</ProfileDir>
+
+  Linux example:
+    <GameDir>/home/yourname/.steam/steam/steamapps/common/ULTRAKILL</GameDir>
+    <ProfileDir>/home/yourname/.config/r2modmanPlus-local/ULTRAKILL/profiles/Default</ProfileDir>
+
+  Linux (external drive) example:
+    <GameDir>/run/media/yourname/SteamLibrary/steamapps/common/ULTRAKILL</GameDir>
+    <ProfileDir>/home/yourname/.config/r2modmanPlus-local/ULTRAKILL/profiles/Default</ProfileDir>
+-->
+<Project>
+  <PropertyGroup>
+    <GameDir>FILL_IN_GAME_PATH</GameDir>
+    <ProfileDir>FILL_IN_PROFILE_PATH</ProfileDir>
+  </PropertyGroup>
+</Project>

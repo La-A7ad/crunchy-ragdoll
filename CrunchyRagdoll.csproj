@@ -1,0 +1,78 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>CrunchyRagdoll</AssemblyName>
+    <RootNamespace>CrunchyRagdoll</RootNamespace>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!--
+    Copy GamePaths.props.example → GamePaths.props and fill in your paths.
+    GamePaths.props is gitignored so your local machine paths never end up in git.
+  -->
+  <Import Project="GamePaths.props" Condition="Exists('GamePaths.props')" />
+
+  <!--
+    Fallback: read from environment variables.
+    Set ULTRAKILL_PATH and R2MODMAN_PROFILE in your shell / CI.
+      export ULTRAKILL_PATH="$HOME/.steam/steam/steamapps/common/ULTRAKILL"
+      export R2MODMAN_PROFILE="$HOME/.config/r2modmanPlus-local/ULTRAKILL/profiles/Default"
+  -->
+  <PropertyGroup Condition="'$(GameDir)' == ''">
+    <GameDir>$(ULTRAKILL_PATH)</GameDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(ProfileDir)' == ''">
+    <ProfileDir>$(R2MODMAN_PROFILE)</ProfileDir>
+  </PropertyGroup>
+
+  <!-- Auto-deploy to r2modman on build (only when ProfileDir is set) -->
+  <Target Name="DeployToPlugins" AfterTargets="Build"
+          Condition="'$(ProfileDir)' != '' AND Exists('$(ProfileDir)')">
+    <Copy SourceFiles="$(TargetPath)"
+          DestinationFolder="$(ProfileDir)/BepInEx/plugins/CrunchyRagdoll/" />
+    <Message Text="Deployed to $(ProfileDir)/BepInEx/plugins/CrunchyRagdoll/" Importance="high" />
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(GameDir)/BepInEx/core/BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDir)/BepInEx/core/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameDir)/ULTRAKILL_Data/Managed/UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameDir)/ULTRAKILL_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(GameDir)/ULTRAKILL_Data/Managed/UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(GameDir)/ULTRAKILL_Data/Managed/UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameDir)/ULTRAKILL_Data/Managed/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!--
+      Optional: PluginConfigurator by EternalsTeam (live in-game sliders).
+      Install via r2modman: EternalsTeam-PluginConfigurator
+      Without it the mod still works using the BepInEx .cfg file.
+    -->
+    <Reference Include="PluginConfigurator"
+               Condition="Exists('$(ProfileDir)/BepInEx/plugins/EternalsTeam-PluginConfigurator/PluginConfigurator/PluginConfigurator.dll')">
+      <HintPath>$(ProfileDir)/BepInEx/plugins/EternalsTeam-PluginConfigurator/PluginConfigurator/PluginConfigurator.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
