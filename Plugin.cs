@@ -82,23 +82,23 @@ namespace CrunchyRagdoll
                 "Master switch. When false, neither animation nor ragdoll stepping is applied.");
 
             _cfgAnimTau = Config.Bind(
-                "Animation", "CrunchinessDegrees", 5f,
+                "Animation", "CrunchinessDegrees", 18f,
                 "Rotation deviation (degrees) before animation stepper snaps. Lower = more frames held.");
             _cfgGaussPoints = Config.Bind(
-                "Animation", "HoldCandidatesPerSegment", 2,
+                "Animation", "HoldCandidatesPerSegment", 1,
                 "Arc-length candidate points per PCHIP segment (1-4).");
 
             _cfgRagdollTau = Config.Bind(
-                "Ragdoll", "CrunchinessDegrees", 12f,
+                "Ragdoll", "CrunchinessDegrees", 25f,
                 "Rotation deviation (degrees) before ragdoll proxy snaps.");
             _cfgRagdollPosTau = Config.Bind(
-                "Ragdoll", "PositionThresholdMeters", 0.08f,
+                "Ragdoll", "PositionThresholdMeters", 0.15f,
                 "World-space translation (meters) before ragdoll proxy snaps.");
             _cfgMinHoldFrames = Config.Bind(
-                "Ragdoll", "MinHoldFrames", 2,
+                "Ragdoll", "MinHoldFrames", 3,
                 "Minimum physics frames to hold a ragdoll pose before snapping.");
             _cfgMaxHoldFrames = Config.Bind(
-                "Ragdoll", "MaxHoldFrames", 4,
+                "Ragdoll", "MaxHoldFrames", 6,
                 "Maximum physics frames before forcing a snap regardless of deviation.");
 
             _cfgLogDiagnostics = Config.Bind(

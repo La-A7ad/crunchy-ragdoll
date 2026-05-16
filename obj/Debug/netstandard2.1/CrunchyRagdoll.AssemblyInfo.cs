@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrunchyRagdoll")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4112cd9b3b1c60d55d88fdfb9100c238b4ae3238")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87aeb172e1b22e53fd210b9c62e2f476902386f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrunchyRagdoll")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrunchyRagdoll")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
