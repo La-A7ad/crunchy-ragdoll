@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <GameDir>/run/media/Angel/7862c62c-3304-45a9-80f1-1244dca86db8/SteamLibrary/steamapps/common/ULTRAKILL</GameDir>
+    <ProfileDir>/home/Angel/.config/r2modmanPlus-local/ULTRAKILL/profiles/Default</ProfileDir>
+    <OnTwosDir>../OnTwos</OnTwosDir>
+  </PropertyGroup>
+</Project>

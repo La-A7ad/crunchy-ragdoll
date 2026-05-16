@@ -1,0 +1,11 @@
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/bin/Release/netstandard2.1/CrunchyRagdoll.deps.json
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/bin/Release/netstandard2.1/CrunchyRagdoll.dll
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/bin/Release/netstandard2.1/CrunchyRagdoll.pdb
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.csproj.AssemblyReference.cache
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.GeneratedMSBuildEditorConfig.editorconfig
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.AssemblyInfoInputs.cache
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.AssemblyInfo.cs
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.csproj.CoreCompileInputs.cache
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.sourcelink.json
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.dll
+/home/Angel/Desktop/Projects/Unity/ULTRAKILL-Crunchy/crunchy-ragdoll/obj/Release/netstandard2.1/CrunchyRagdoll.pdb
